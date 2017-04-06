@@ -1,0 +1,104 @@
+  <div class="panel-group" id="ops-accordion-Repository-GET">
+    <div class="panel panel-default">
+        <div class="panel-heading" data-toggle="collapse" data-parent="ops-accordion-Repository-GET" href="#ops-collapse-Repository-GET">
+            <h4 class="panel-title">
+                <span class="badge" style="width:70px">GET</span>
+                /repository            </h4>
+        </div>
+
+        <div class="panel-collapse collapse" id="ops-collapse-Repository-GET">
+            <div class="panel-body">
+                <p class="text-muted"><p>Return a set of all allowed repositories</p>
+</p>
+
+                
+                <div class="panel-info">
+                    <div class="panel-heading"><h4 class="panel-title">Request</h4></div>
+
+                    <div class="panel-body">
+                        <h4>Headers</h4>
+                        <table class="table table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Header</th>
+                                    <th>Value</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Accept</td>
+                                    <td class="list-group"><div class="list-group-item">application/vnd.modpack.v1+json</div>
+<div class="list-group-item">application/hal+json</div>
+<div class="list-group-item">application/json</div></td>
+                                </tr>
+                                                                                            </tbody>
+                        </table>
+
+                                            </div>
+                </div>
+
+                <div class="panel-info">
+                    <div class="panel-heading"><h4 class="panel-title">Response</h4></div>
+
+                    <div class="panel-body">
+                        <h4>Status Codes</h4>
+                        <ul class="list-group">
+<li class="list-group-item"><strong>406:</strong> Not Acceptable</li>
+<li class="list-group-item"><strong>415:</strong> Unsupported Media Type</li>
+<li class="list-group-item"><strong>200:</strong> OK</li>
+</ul>
+
+                        <h4>Headers</h4>
+                        <table class="table table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Header</th>
+                                    <th>Value</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Content-Type</td>
+                                    <td class="list-group"><div class="list-group-item">application/vnd.modpack.v1+json</div>
+<div class="list-group-item">application/hal+json</div>
+<div class="list-group-item">application/json</div></td>
+                                </tr>
+                                <tr>
+                                    <td>Allow</td>
+                                    <td class="text-muted">Comma-separated list of all HTTP methods allowed</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                                                <h4>Body</h4>
+                        <pre class="pre-scrollable">{
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/repository?page=1"
+    },
+    "first": {
+      "href": "http://localhost:8080/repository"
+    },
+    "last": {
+      "href": "http://localhost:8080/repository?page=1"
+    }
+  },
+  "_embedded": {
+    "repository": [
+      {
+        "token": "mws",
+        "name": "Modpack-Webservice",
+        "owner": "combak"
+      }
+    ]
+  },
+  "page_count": 1,
+  "page_size": 25,
+  "total_items": 1,
+  "page": 1
+}</pre>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
