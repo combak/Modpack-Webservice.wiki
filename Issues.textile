@@ -1,0 +1,189 @@
+<div class="panel panel-success">
+
+
+    <div class="panel-collapse collapse in" id="docs-collapse-Issue">
+        <div class="panel-body">
+            <p class="text-muted">
+</p>
+        </div>
+
+        <div class="panel-group" id="ops-accordion-Issue-POST">
+    <div class="panel panel-default">
+        <div class="panel-heading" data-toggle="collapse" data-parent="ops-accordion-Issue-POST" href="#ops-collapse-Issue-POST">
+            <h4 class="panel-title">
+                <span class="badge" style="width:70px">POST</span>
+                /issue            </h4>
+        </div>
+
+        <div class="panel-collapse collapse" id="ops-collapse-Issue-POST">
+            <div class="panel-body">
+                <p class="text-muted">
+</p>
+
+                                <h4>Fields</h4>
+                <table class="table table-striped table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Field</th>
+                            <th>Type</th>
+                            <th>Description</th>
+                            <th class="center-block">Required</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                <tr>
+                                <td>repository</td>
+                                <td>string</td>
+                                <td><p>The token of the related repository.</p>
+</td>
+                                <td class="center-block"><span class="badge">YES</span></td>
+                            </tr>
+                                                    <tr>
+                                <td>name</td>
+                                <td>string</td>
+                                <td><p>The author of the issue.</p>
+</td>
+                                <td class="center-block"><span class="badge">NO</span></td>
+                            </tr>
+                                                    <tr>
+                                <td>title</td>
+                                <td>string</td>
+                                <td><p>The title of the issue,</p>
+</td>
+                                <td class="center-block"><span class="badge">YES</span></td>
+                            </tr>
+                                                    <tr>
+                                <td>description</td>
+                                <td>string</td>
+                                <td><p>The contents of the issue.</p>
+</td>
+                                <td class="center-block"><span class="badge">YES</span></td>
+                            </tr>
+                                            </tbody>
+                </table>
+                
+                <div class="panel-info">
+                    <div class="panel-heading"><h4 class="panel-title">Request</h4></div>
+
+                    <div class="panel-body">
+                        <h4>Headers</h4>
+                        <table class="table table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Header</th>
+                                    <th>Value</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Accept</td>
+                                    <td class="list-group"><div class="list-group-item">application/vnd.modpack.v1+json</div>
+<div class="list-group-item">application/hal+json</div>
+<div class="list-group-item">application/json</div></td>
+                                </tr>
+                                                                <tr>
+                                    <td>Content-Type</td>
+                                    <td class="list-group"><div class="list-group-item">application/vnd.modpack.v1+json</div>
+<div class="list-group-item">application/json</div></td>
+                                </tr>
+                                                                                            </tbody>
+                        </table>
+
+                                                <h4>Body</h4>
+                        <pre class="pre-scrollable">{
+  "repository": "mws",
+  "name" : "DerOli82",
+  "title": "The title of the issue.",
+  "description": "The contents of the issue."
+}</pre>
+                                            </div>
+                </div>
+
+                <div class="panel-info">
+                    <div class="panel-heading"><h4 class="panel-title">Response</h4></div>
+
+                    <div class="panel-body">
+                        <h4>Status Codes</h4>
+                        <ul class="list-group">
+<li class="list-group-item"><strong>406:</strong> Not Acceptable</li>
+<li class="list-group-item"><strong>415:</strong> Unsupported Media Type</li>
+<li class="list-group-item"><strong>201:</strong> Created</li>
+<li class="list-group-item"><strong>400:</strong> Client Error</li>
+<li class="list-group-item"><strong>422:</strong> Unprocessable Entity</li>
+</ul>
+
+                        <h4>Headers</h4>
+                        <table class="table table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Header</th>
+                                    <th>Value</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Content-Type</td>
+                                    <td class="list-group"><div class="list-group-item">application/vnd.modpack.v1+json</div>
+<div class="list-group-item">application/hal+json</div>
+<div class="list-group-item">application/json</div></td>
+                                </tr>
+                                <tr>
+                                    <td>Allow</td>
+                                    <td class="text-muted">Comma-separated list of all HTTP methods allowed</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                                                <h4>Body</h4>
+                        <pre class="pre-scrollable">{
+  "url": "https://api.github.com/repos/combak/Modpack-Webservice/issues/6",
+  "repository_url": "https://api.github.com/repos/combak/Modpack-Webservice",
+  "labels_url": "https://api.github.com/repos/combak/Modpack-Webservice/issues/6/labels{/name}",
+  "comments_url": "https://api.github.com/repos/combak/Modpack-Webservice/issues/6/comments",
+  "events_url": "https://api.github.com/repos/combak/Modpack-Webservice/issues/6/events",
+  "html_url": "https://github.com/combak/Modpack-Webservice/issues/6",
+  "id": 219981100,
+  "number": 6,
+  "title": "The title of the issue.",
+  "user": {
+    "login": "ComBak-Webservices",
+    "id": 26673408,
+    "avatar_url": "https://avatars0.githubusercontent.com/u/26673408?v=3",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/ComBak-Webservices",
+    "html_url": "https://github.com/ComBak-Webservices",
+    "followers_url": "https://api.github.com/users/ComBak-Webservices/followers",
+    "following_url": "https://api.github.com/users/ComBak-Webservices/following{/other_user}",
+    "gists_url": "https://api.github.com/users/ComBak-Webservices/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/ComBak-Webservices/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/ComBak-Webservices/subscriptions",
+    "organizations_url": "https://api.github.com/users/ComBak-Webservices/orgs",
+    "repos_url": "https://api.github.com/users/ComBak-Webservices/repos",
+    "events_url": "https://api.github.com/users/ComBak-Webservices/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/ComBak-Webservices/received_events",
+    "type": "User",
+    "site_admin": false
+  },
+  "labels": [],
+  "state": "open",
+  "locked": false,
+  "assignee": null,
+  "assignees": [],
+  "milestone": null,
+  "comments": 0,
+  "created_at": "2017-04-06T17:56:58Z",
+  "updated_at": "2017-04-06T17:56:58Z",
+  "closed_at": null,
+  "body": "Issue posted by DerOli82: The contents of the issue.",
+  "closed_by": null,
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/issue"
+    }
+  }
+}</pre>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
